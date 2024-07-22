@@ -17,6 +17,8 @@ Por ejemplo:
 
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-2-bim-Kevinme789/blob/6f288662a3bd3323cedad98c480839781b09b5a2/imagenes/herenciaEjemplo3.jpg)
 
+En resumen, la herencia en Python te permite aprovechar las habilidades y conocimientos de las clases base para crear nuevas clases. Esto puede ahorrarte tiempo y esfuerzo en la programación, y puede llevarte a tener un programa final exitoso y completo. 
+
 ## Bibliografía
 Herencia en Python. (n.d.). El Libro De Python. https://ellibrodepython.com/herencia-en-python#extendiendo-y-modificando-m%C3%A9todos
 
