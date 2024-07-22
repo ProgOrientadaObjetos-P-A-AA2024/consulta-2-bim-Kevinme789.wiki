@@ -10,5 +10,13 @@ Es posible tener una clase que herede de varias clases simultáneamente, lo que 
 
 ![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-2-bim-Kevinme789/blob/a05f7325969fae8f540f76e2219fbd3d65ddf39b/imagenes/herenciaEjemplo2.jpg)
 
-## Bibliografia
+### Las clases anidadas
+Las clases anidadas son clases que se definen dentro de otras clases. Una clase anidada es una clase completamente funcional que se comporta de la misma manera que cualquier otra clase, pero está «anidada» dentro de otra clase. Las clases anidadas pueden acceder a los atributos y métodos de la clase padre, lo que puede ser útil para organizar el código de manera más clara y eficiente.
+
+Por ejemplo:
+
+
+## Bibliografía
 Herencia en Python. (n.d.). El Libro De Python. https://ellibrodepython.com/herencia-en-python#extendiendo-y-modificando-m%C3%A9todos
+
+Atareao. (2023, April 5). La herencia en Python o heredar metodos y atributos - atareao con Linux. Atareao Con Linux. https://atareao.es/pyldora/la-herencia-en-python/
