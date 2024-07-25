@@ -19,7 +19,18 @@ Por ejemplo:
 
 En resumen, la herencia en Python te permite aprovechar las habilidades y conocimientos de las clases base para crear nuevas clases. Esto puede ahorrarte tiempo y esfuerzo en la programación, y puede llevarte a tener un programa final exitoso y completo. 
 
+## Polimorfismo
+El polimorfismo se refiere a la capacidad de utilizar una interfaz única para objetos de diferentes clases. Python permite que diferentes clases tengan métodos con el mismo nombre, pero con implementaciones específicas para cada clase. Esto significa que un método puede comportarse de manera diferente dependiendo del objeto que lo invoque.
+
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-2-bim-Kevinme789/blob/8826639461b9217485015fed868c19b9d026520b/imagenes/polimorfismoEjemplo1.jpg)
+
+En el ejemplo anterior, la función imprimir_informacion_vehiculo puede aceptar cualquier objeto que tenga un método mostrar_informacion, demostrando cómo el polimorfismo permite tratar objetos de diferentes clases de manera uniforme.
+
+La combinación de herencia y polimorfismo en Python facilita la creación de estructuras de código flexibles y extensibles, donde las nuevas funcionalidades pueden ser añadidas o modificadas con facilidad, manteniendo al mismo tiempo la claridad y la cohesión del código.
+
 ## Bibliografía
 Herencia en Python. (n.d.). El Libro De Python. https://ellibrodepython.com/herencia-en-python#extendiendo-y-modificando-m%C3%A9todos
 
 Atareao. (2023, April 5). La herencia en Python o heredar metodos y atributos - atareao con Linux. Atareao Con Linux. https://atareao.es/pyldora/la-herencia-en-python/
+
+Líderes en formación tecnológica, reskilling y upskilling | OpenWebinars. (n.d.). OpenWebinars.net. https://openwebinars.net/blog/python-estructuras-datos-poo/
