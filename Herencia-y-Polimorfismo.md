@@ -27,10 +27,14 @@ El polimorfismo se refiere a la capacidad de utilizar una interfaz única para o
 En el ejemplo anterior, la función imprimir_informacion_vehiculo puede aceptar cualquier objeto que tenga un método mostrar_informacion, demostrando cómo el polimorfismo permite tratar objetos de diferentes clases de manera uniforme.
 
 La combinación de herencia y polimorfismo en Python facilita la creación de estructuras de código flexibles y extensibles, donde las nuevas funcionalidades pueden ser añadidas o modificadas con facilidad, manteniendo al mismo tiempo la claridad y la cohesión del código.
-
+### Ten en cuenta lo siguiente en cuanto al polimorfismo:
+* El polimorfismo es la capacidad de objetos de diferentes clases para responder al mismo mensaje. En otras palabras, dos objetos de diferentes clases pueden tener métodos con el mismo nombre, y ambos métodos pueden ser llamados con el mismo código, dando respuestas diferentes.
+* El polimorfismo es una forma de lograr una mayor flexibilidad en nuestro código.
 ## Bibliografía
 Herencia en Python. (n.d.). El Libro De Python. https://ellibrodepython.com/herencia-en-python#extendiendo-y-modificando-m%C3%A9todos
 
 Atareao. (2023, April 5). La herencia en Python o heredar metodos y atributos - atareao con Linux. Atareao Con Linux. https://atareao.es/pyldora/la-herencia-en-python/
 
 Líderes en formación tecnológica, reskilling y upskilling | OpenWebinars. (n.d.). OpenWebinars.net. https://openwebinars.net/blog/python-estructuras-datos-poo/
+
+(26) POO práctico - Polimorfismo con Python | LinkedIn. (n.d.). https://www.linkedin.com/pulse/poo-pr%C3%A1ctico-polimorfismo-con-python-johan-moises-ariza-mahecha/
